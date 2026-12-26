@@ -1,0 +1,48 @@
+ QUALCOMM – WEEK 1 BASELINE ASSESSMENT
+
+Domain: Emerging Technologies  
+Challenge: Snapdragon AI Lab Build & Present Challenge
+
+1. What is a computer?
+
+Answer: A computer is an electronic device that accepts data, processes it, stores it and produces useful information.
+
+2. What is hardware?
+
+Answer: Hardware refers to the physical parts of a computer that we can touch, such as the keyboard, mouse, monitor and processor.
+
+3. What is software?
+
+Answer: Software is a set of programs or instructions that tells a computer what to do. Examples include Windows, Python and Google Chrome.
+
+4. What is an operating system?
+
+Answer: An operating system is system software that manages computer hardware and software. Examples include Windows, Linux and macOS.
+
+5. What is the purpose of RAM?
+
+Answer: RAM (Random Access Memory) temporarily stores data and programs that the computer is currently using. It helps the computer work faster.
+
+6. What is cloud computing?
+
+Answer: Cloud computing means using internet-based services to store data, run applications and access computing resources without depending only on our own computer.
+
+7. What is Artificial Intelligence?
+
+Answer: Artificial Intelligence (AI) is a technology that enables computers to perform tasks that normally require human intelligence, such as learning, problem-solving and understanding language.
+
+8. Why is cybersecurity important?
+
+Answer: Cybersecurity protects computers, networks and personal information from hackers, viruses and unauthorized access.
+
+9. What is a file extension?
+
+Answer: A file extension is the ending of a filename that identifies its file type. Examples include `.txt`, `.pdf`, `.jpg` and `.py`.
+
+10. What is the purpose of a command prompt?
+
+Answer: Command Prompt is a Windows tool that allows users to interact with the computer by typing commands to perform tasks such as creating folders, managing files and running programs.
+
+ Learning Goal
+
+To understand basic computing concepts, digital safety, operating systems and emerging technologies.

@@ -1,0 +1,20 @@
+Zoho Coding Challenge – Week 1 Baseline Assessment
+
+Domain: Software Development & Cloud Technologies 
+Challenge: Zoho Coding / Hiring Challenges
+
+Baseline Knowledge
+
+1. What is a programming language?
+2. What is a variable?
+3. What is an integer data type?
+4. What is the purpose of the print statement?
+5. What is an if-else statement?
+6. What is a loop?
+7. What is an array?
+8. What is a function?
+9. What is debugging?
+10. What is the difference between syntax and logic errors?
+ Learning Goal
+
+To understand basic programming concepts and develop problem-solving skills using Java or Python.
